@@ -49,3 +49,13 @@ Pods/
 !Assets/**/*.meta
 !ProjectSettings/**/*.asset
 !Packages/manifest.json
+
+# Built game
+Windows_build/
+*.exe
+*_Data/
+MonoBleedingEdge/
+D3D12/
+UnityPlayer.dll
+UnityCrashHandler64.exe
+*_BurstDebugInformation_DoNotShip*/
